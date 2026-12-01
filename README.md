@@ -2,7 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101820,50:263746,100:C68B3C&height=190&section=header&text=V8%20ENGINE&fontSize=54&fontColor=FFFFFF&fontAlignY=42&animation=fadeIn&desc=از%20هندسه%20تا%20مونتاژ&descSize=18&descAlignY=68" width="100%" alt="V8 Engine header">
 
-# ⚙️ مدل سه‌بعدی موتور V8
 ### طراحی و مونتاژ در SOLIDWORKS
 
 `MECHANICAL DESIGN`　·　`3D MODELING`　·　`CAD ASSEMBLY`
