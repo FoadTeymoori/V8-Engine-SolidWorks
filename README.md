@@ -1,20 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101820,50:263746,100:C68B3C&height=190&section=header&text=V8%20ENGINE&fontSize=54&fontColor=FFFFFF&fontAlignY=42&animation=fadeIn&desc=از%20هندسه%20تا%20مونتاژ&descSize=18&descAlignY=68" width="100%" alt="V8 Engine header">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101820,50:263746,100:C68B3C&height=190&section=header&text=V8%20ENGINE&fontSize=54&fontColor=FFFFFF&fontAlignY=42&animation=fadeIn&desc=%SOLIDWORKS&descSize=18&descAlignY=68" width="100%" alt="V8 Engine header">
 
-### طراحی و مونتاژ در SOLIDWORKS
 
-`MECHANICAL DESIGN`　·　`3D MODELING`　·　`CAD ASSEMBLY`
-
-</div>
 
 ---
 
 
 
-
-در این پروژه، یک موتور هشت‌سیلندر **V8** را در **SOLIDWORKS** به‌صورت سه‌بعدی طراحی و مونتاژ کردم. هدف، شناخت بهتر ساختار موتور و تجربهٔ عملی در مدل‌سازی مکانیکی و سرهم‌کردن اجزای یک مجموعهٔ CAD است.
-
+طراحی موتور هشت سیلندر در سالید ورک 
 
 
 <div align="center">
